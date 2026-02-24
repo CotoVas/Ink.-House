@@ -1,0 +1,262 @@
+
+@media (max-width: 320px) {
+
+    html, body {
+        overflow-x: hidden;
+        position: relative;
+    }
+
+    .container {
+        padding: 0 15px; 
+        max-width: 100%;
+    }
+
+    .header {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .header__container {
+        padding: 0;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .header__top {
+        width: 100%;
+        background-color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 14px 15px;
+    }
+
+    .logo__img {
+        width: auto;
+        height: 32px;
+    }
+
+    .header__nav {
+        width: 100%;
+        background-color: #E1EDE6;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 20px;
+        gap: 0;
+    }
+
+    .menu {
+        display: none; 
+    }
+
+    .cards {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .card {
+        width: 100%; 
+        max-width: 290px; 
+        margin: 0 auto;
+    }
+
+    .card__image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .hero {
+        margin-top: 60px !important;
+    }
+
+    .hero__container {
+        flex-direction: column;
+        text-align: left;
+        padding-top: 30px;
+    }
+
+    .hero__title {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+    
+    .hero img {
+        display: none;
+    }
+    
+    .collection svg {
+        width: 50px !important;
+        height: 50px !important;
+    }
+
+    .collection__title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .collection__text {
+        font-size: 16px;
+    }
+
+    .collection__btn {
+        width: 100% !important;
+    }
+
+    .catalog__header {
+        display: flex;
+        flex-direction: column; 
+    }
+
+    .catalog__title, .team__title {
+        font-size: 24px;
+    }
+
+    .team__description {
+        font-size: 16px;
+    }
+
+    .catalog__btn, .catalog__btn__france {
+        font-size: 15px;
+    }
+
+    .team__container {
+    flex-direction: column;
+    align-items: center;
+    }
+
+
+
+    .footer {
+    background-color: #d6ddd4;
+    padding: 28px 0 16px;
+    width: 100%;
+  }
+
+  .footer__container {
+    display: flex;
+    flex-direction: column;
+    padding: 0 24px;
+    max-width: 320px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .footer__logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+
+  .footer__logo svg {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    stroke: #3a5a36;
+  }
+
+  .footer__logo span {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #2a3028;
+    letter-spacing: 0.02em;
+  }
+
+
+  .footer__nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 8px;
+    margin-bottom: 28px;
+  }
+
+  .footer__col-title {
+    font-size: 13px;
+    font-weight: 400;
+    color: #2a3028;
+    margin-bottom: 5px;
+    display: block;
+  }
+
+  .footer__col-title--small {
+    font-size: 13px;
+    color: #6b7a68;
+  }
+
+  .footer__col a,
+  .footer__col span {
+    display: block;
+    font-size: 13px;
+    color: #6b7a68;
+    font-weight: 300;
+    line-height: 1.7;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer__col a:hover {
+    color: #2a3028;
+  }
+
+  .footer__bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .footer__social {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .footer__social a {
+    color: #2a3028;
+    opacity: 0.75;
+    transition: opacity 0.2s;
+    display: flex;
+  }
+
+  .footer__social a:hover {
+    opacity: 1;
+  }
+
+  .footer__social svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+  }
+
+  .footer__copy {
+    font-size: 10px;
+    color: #7a8a77;
+    font-weight: 300;
+    letter-spacing: 0.01em;
+    margin: 0;
+  }
+
+  .burger {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        background: none;
+        border: none;
+        padding: 0;
+    }
+
+    .burger__line {
+        display: block;
+        width: 24px;
+        height: 2px;
+        background-color: #2C2D35;
+        border-radius: 2px;
+    }
+
+}
